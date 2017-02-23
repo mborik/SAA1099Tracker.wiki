@@ -1,4 +1,4 @@
-## SAA1099Tracker
+# SAA1099Tracker
 
 + SAA1099Tracker is an offline storage HTML5/JavaScript chiptune music tracker.
   It emulates **soundchip Philips SAA 1099**, programmable sound generator produced
@@ -16,7 +16,7 @@
   noise generator (and its frequency) mixed into chosen amplitude for every
   interrupt of the processor _(or so called "tick")_.
   Every tick of the sample can be also fine-tuned with precise pitch-shift.
-  Sample can be looped in any of its waveform and optionaly marked with
+  Sample can be looped in any of its waveform and optionally marked with
   releasable flag which leads to play the rest of sample data after the loop
   section if note was released in the tracklist.
 
@@ -24,7 +24,7 @@
   up or down. It could be used for false-chords and special trill effects.
 
 
-## BASIC HARDWARE SPECIFICATIONS AND LIMITATIONS FOR MUSICIANS
+## Hardware specifications and limitations for musicians
 
 + Philips SAA 1099 has some rules for envelope or noise control, that you need
   to set by parameters in specific channels. We have two envelope generators,
